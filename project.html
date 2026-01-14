@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jla's Yummy</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #ffe6f0;
+            color: #444;
+        }
+        header {
+            background-color: #ff9acb;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: #ffb6d9;
+            padding: 10px;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        .container {
+            padding: 30px;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1.8em;
+            color: #ff4f9a;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 15px;
+        }
+        .card h3 {
+            margin: 10px 0 5px;
+            color: #ff4f9a;
+        }
+        .card p {
+            margin: 5px 0;
+        }
+        .price {
+            font-weight: bold;
+            color: #ff6fae;
+        }
+        .btn {
+            margin-top: 10px;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 20px;
+            background-color: #ff9acb;
+            color: white;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #ff6fae;
+        }
+        footer {
+            background-color: #ff9acb;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        .info-box {
+            background: #ffe6f0;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+}
+
+        .info-box p {
+            margin: 6px 0;
+}
+
+        .info-box iframe {
+            width: 100%;
+            height: 250px;
+            border-radius: 12px;
+            border: none;
+}
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <img src="gambar/logonajla.png" alt="Logo Jla's Yummy" width="100", class="logo">
+        <div>
+            <h1>Jla's Yummy</h1>
+            <p>Foods & Drinks</p>
+        </div>
+    </div>
+</header>
+
+
+<nav>
+    <a href="#about">About Us</a>
+    <a href="#makanan"> Menu Makanan</a>
+    <a href="#minuman">Menu Minuman</a>
+    <a href="#location">Location</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="about">
+    <h2 class="section-title">💖 About Us</h2>
+    <div class="card">
+        <p>
+            Jla’s Yummy adalah usaha makanan dan minuman yang menyajikan berbagai camilan dan minuman segar dengan cita rasa lezat dan harga terjangkau. 
+        </p>
+        <p>
+            Melalui website ini, Jla's Yummy ingin memberikan kemudahan bagi pelanggan untuk melihat menu.
+        </p>
+    </div>
+</div>
+
+<div class="container" id="makanan">
+    <h2 class="section-title">🍰 Menu Makanan</h2>
+    <div class="products">
+        <div class="card">
+            <img src="gambar/saladbuah.jpeg" alt="Salad Buah">
+            <h3>Salad Buah</h3>
+            <p>Buah segar dengan saus creamy manis</p>
+            <p class="price">Rp 25.000</p>
+        </div>
+        <div class="card">
+            <img src="gambar/kentanggoreng.jpeg" alt="Kentang Goreng">
+            <h3>Kentang Goreng</h3>
+            <p>Renyan di luar, lembut di dalam</p>
+            <p class="price">Rp 10.000</p>
+        </div>
+        <div class="card">
+            <img src="gambar/onionring.jpeg" alt="Onion Ring">
+            <h3>Onion Ring</h3>
+            <p>Bawang renyah berbalut tepung gurih</p>
+            <p class="price">Rp 12.000</p>
+        </div>
+        <div class="card">
+            <img src="gambar/dimsum.jpeg" alt="Dimsum">
+            <h3>Dimsum</h3>
+            <p>Daging lembut dengan cita rasa gurih</p>
+            <p class="price">Rp 20.000</p>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="minuman">
+    <h2 class="section-title">🥤 Menu Minuman</h2>
+    <div class="products">
+        <div class="card">
+            <img src="gambar/escoklat.jpeg" alt="Smoothies">
+            <h3>Smoothies</h3>
+            <p>Creamy dan menyegarkan</p>
+            <p class="price">Rp 10.000</p>
+        </div>
+        <div class="card">
+            <img src="gambar/jusmangga.jpeg" alt="Jus Mangga">
+            <h3>Jus Mangga</h3>
+            <p>Segar dari mangga pilihan</p>
+            <p class="price">Rp 5.000</p>
+        </div>
+        <div class="card">
+            <img src="gambar/tehmanis.jpeg" alt="Es Teh Manis">
+            <h3>Es Teh Manis</h3>
+            <p>Teh segar</p>
+            <p class="price">Rp 5.000</p>
+        </div>
+        <div class="card">
+            <img src="gambar/esmilo.jpeg" alt="Es Milo">
+            <h3>Es Milo</h3>
+            <p>Coklat dingin yang nikmat</p>
+            <p class="price">Rp 5.000</p>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="location">
+    <h2 class="section-title">📍 Location</h2>
+    <div class="info-box">
+        <p><strong>Alamat:</strong> Depan Masjid Raya Baitul Amin, Tanjung Mulia, Kecamatan Pagar Merbau</p>
+        <p><strong>Hari, Jam Buka:</strong> Sabtu, 17.00 – 22.00 WIB</p>
+
+        <!-- Google Maps -->
+        <iframe 
+            src="https://www.google.com/maps?q=Masjid%20Raya%20Baitul%20Amin%20Tanjung%20Mulia%Pagar%20Merbau&output=embed">
+        </iframe>
+    </div>
+</div>
+
+<div class="container" id="contact">
+    <h2 class="section-title">📞 Contact Us</h2>
+    <div class="info-box">
+        <p><strong>WhatsApp:</strong> 082163804882</p>
+        <p><strong>Instagram:</strong> najlanst_</p>
+        <p><strong>Email:</strong> najlanasution8@gmail.com</p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Jla's Yummy | Kelompok 5 Pemrograman Web</p>
+</footer>
+
+</body>
+</html>
